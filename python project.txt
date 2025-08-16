@@ -1,0 +1,33 @@
+--- Resume Analysis ---
+
+Programming Skills Found: python, java, sql
+   - Python Level: Beginner
+   - Java Level: Beginner
+   - Sql Level: Beginner
+Programming Skills Missing: c++
+Skill Strength: [***-------] 
+
+Web Skills Found: html, css, django
+   - Html Level: Beginner
+   - Css Level: Beginner
+   - Django Level: Beginner
+Web Skills Missing: javascript, react, flask
+Skill Strength: [***-------] 
+
+Tools Skills Found: git, linux
+   - Git Level: Beginner
+   - Linux Level: Beginner
+Tools Skills Missing: aws
+Skill Strength: [**--------] 
+
+Experience Keywords Found: internship, project
+Job Role Keywords Found: python developer
+Overall Skill Match Score: 61.54%
+
+✅ Your resume is strong and ready for job applications!
+Suggested Skills to Improve: c++, javascript, react, flask, aws
+
+Suggested Cover Letter Start:
+I am excited to apply for the Python Developer position.
+I have experience in python, java, sql, html, css, django, git, linux
+and I am eager to contribute to your team.
